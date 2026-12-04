@@ -15,9 +15,9 @@ with a short code or a QR code.
 
 ## Screenshots
 
-| Home | Build | Abilities | In-game mode |
+| Home | Build | In-game mode | Build summary |
 |:---:|:---:|:---:|:---:|
-| ![Home](screenshots/home.png) | ![Build](screenshots/build.png) | ![Abilities](screenshots/abilities.png) | ![In-game mode](screenshots/ingame.png) |
+| <img src="screenshots/home.png" width="200" alt="Home"> | <img src="screenshots/build.png" width="200" alt="Build"> | <img src="screenshots/ingame.png" width="200" alt="In-game mode"> | <img src="screenshots/summary.png" width="200" alt="Build summary"> |
 
 <!-- Optional: a short GIF of the app in use -->
 <!-- ![Soulsmith in use](screenshots/demo.gif) -->
