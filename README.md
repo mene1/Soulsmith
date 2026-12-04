@@ -1,6 +1,6 @@
 <div align="center">
 
-# Soulsmith
+<img src="screenshots/banner.png" width="700" alt="Soulsmith, build planner for Deadlock">
 
 **A build planner for Deadlock, made for your phone.**
 
